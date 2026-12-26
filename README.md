@@ -16,7 +16,6 @@ My current focus is on web development, backend APIs, database driven applicatio
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charles-okorji-195779298)
 [![Gmail](https://img.shields.io/badge/GMAIL-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:okorjicharles14@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CharlesOkorji)
 
 ***
 
