@@ -22,40 +22,40 @@ My current focus is on web development, backend APIs, database driven applicatio
 
 ## 🧠 Languages That I Know
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-6A7B8C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<a name="badgecpp"><img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white"></a>
+<a name="badgec"><img alt="C" src="https://img.shields.io/badge/C-6A7B8C?style=for-the-badge&amp;logo=c&amp;logoColor=white"></a>
+<a name="badgejava"><img alt="Java" src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white"></a>
+<a name="badgejavascript"><img alt="JavaScript" src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"></a>
+<a name="badgetypescript"><img alt="TypeScript" src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"></a>
+<a name="badgepython"><img alt="Python" src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"></a>
+<a name="badgehtml5"><img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"></a>
+<a name="badgecss3"><img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white"></a>
 
 ***
 
 ## 🧰 Frameworks / Libraries / Tools I Work With
 
-![React](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/EXPRESS.JS-000000?style=for-the-badge&logo=express&logoColor=white)
-![Expo](https://img.shields.io/badge/EXPO-000020?style=for-the-badge&logo=expo&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JAVAFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<a name="badgereact"><img alt="React" src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB"></a>
+<a name="badgenextjs"><img alt="Next.js" src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white"></a>
+<a name="badgenodejs"><img alt="Node.js" src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white"></a>
+<a name="badgeexpressjs"><img alt="Express.js" src="https://img.shields.io/badge/EXPRESS.JS-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white"></a>
+<a name="badgeexpo"><img alt="Expo" src="https://img.shields.io/badge/EXPO-000020?style=for-the-badge&amp;logo=expo&amp;logoColor=white"></a>
+<a name="badgejavafx"><img alt="JavaFX" src="https://img.shields.io/badge/JAVAFX-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white"></a>
+<a name="badgeopencv"><img alt="OpenCV" src="https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&amp;logo=opencv&amp;logoColor=white"></a>
+<a name="badgetensorflow"><img alt="TensorFlow" src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white"></a>
+<a name="badgekeras"><img alt="Keras" src="https://img.shields.io/badge/KERAS-D00000?style=for-the-badge&amp;logo=keras&amp;logoColor=white"></a>
+<a name="badgedocker"><img alt="Docker" src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"></a>
+<a name="badgepostman"><img alt="Postman" src="https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white"></a>
+<a name="badgegit"><img alt="Git" src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white"></a>
+<a name="badgevscode"><img alt="VS Code" src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white"></a>
 
 ***
 
 ## 🗄️ Databases I Have Worked With
 
-![MongoDB](https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MongoDB Atlas](https://img.shields.io/badge/MONGODB_ATLAS-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Oracle SQL](https://img.shields.io/badge/ORACLE_SQL-F80000?style=for-the-badge)
+<a name="badgemongodb"><img alt="MongoDB" src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white"></a>
+<a name="badgemongodbatlas"><img alt="MongoDB Atlas" src="https://img.shields.io/badge/MONGODB_ATLAS-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white"></a>
+<a name="badgeoraclesql"><img alt="Oracle SQL" src="https://img.shields.io/badge/ORACLE_SQL-F80000?style=for-the-badge"></a>
 
 ***
 
